@@ -24,3 +24,10 @@ beautifulsoup4==4.12.3
 # available on 2025-02-21, the date of the notebook's last recorded run.
 faiss-cpu==1.9.0.post1
 ipykernel==6.29.5
+
+# Agent frameworks notebooks (agent_frameworks_hello, agent_frameworks_comparison).
+# Added 2026-12-08; ranges, not pins, because these notebooks track current APIs.
+crewai>=0.1.0
+smolai>=0.1.0
+autogenstudio>=0.1.0
+jupyter>=1.0.0
