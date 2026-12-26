@@ -1,5 +1,7 @@
 # LangChain and LangGraph Zero to Hero
 
+> **Archived project.** This project is no longer maintained. The notebook remains available as a historical learning resource.
+
 A hands-on notebook that walks through the core building blocks of LangChain and LangGraph, from a first model call to tool-using agents with memory and human-in-the-loop review. It brings examples from the official LangChain and LangGraph documentation and community material together into one guided path.
 
 > **Versioned educational snapshot.** The notebook was written and run in February 2025 against LangChain 0.3.2 and LangGraph 0.2.60 (exact pins in `requirements.txt`). It is a learning resource, not production code and not a reference for the latest APIs. Several imports and classes it uses, such as `ConversationBufferMemory`, `LLMChain`, `langchain.vectorstores` and the `state_modifier` argument, have since been deprecated or renamed upstream. Check the current [LangChain](https://python.langchain.com/) and [LangGraph](https://langchain-ai.github.io/langgraph/) documentation before reusing these patterns.
